@@ -1,0 +1,2 @@
+o tutorial e o playstate vao extender o state BaseGameplay por motivos de muita repetição de código e os caralho.
+

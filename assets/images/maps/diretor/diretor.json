@@ -1,0 +1,13 @@
+{
+    "TILE_SIZE": 35,
+
+    "playerPos":[
+        108.7, 340.3
+    ],
+
+    "enemyPositions":[
+    ],
+
+    "exitBlockPos":[]
+    
+}

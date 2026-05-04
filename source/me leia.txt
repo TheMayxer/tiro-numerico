@@ -1,0 +1,1 @@
+o jogo no inicio não teve como intuito de ter um código limpo e organizado. Agora depois que foi mostrado em aula, ele pode ser continuado ou simplesmente deixado de canto, então ainda tenho muito o que pensar sobre ele

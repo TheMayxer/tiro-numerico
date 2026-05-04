@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="texture.png">
+	<!-- Created with Adobe Animate version 23.0.1.70 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="idle0000" x="276" y="6" width="123" height="182"/>
+	<SubTexture name="walking0002" x="6" y="6" width="133" height="171" frameX="0" frameY="0" frameWidth="133" frameHeight="187"/>
+	<SubTexture name="walking0003" x="6" y="6" width="133" height="171" frameX="0" frameY="0" frameWidth="133" frameHeight="187"/>
+	<SubTexture name="walking0004" x="6" y="183" width="133" height="171" frameX="0" frameY="-1" frameWidth="133" frameHeight="187"/>
+	<SubTexture name="walking0005" x="6" y="183" width="133" height="171" frameX="0" frameY="-1" frameWidth="133" frameHeight="187"/>
+	<SubTexture name="walking0006" x="145" y="6" width="125" height="181" frameX="-2" frameY="-6" frameWidth="133" frameHeight="187"/>
+	<SubTexture name="walking0007" x="145" y="6" width="125" height="181" frameX="-2" frameY="-6" frameWidth="133" frameHeight="187"/>
+	<SubTexture name="walking0008" x="274" y="194" width="123" height="181" frameX="0" frameY="0" frameWidth="133" frameHeight="187"/>
+	<SubTexture name="walking0009" x="274" y="194" width="123" height="181" frameX="0" frameY="0" frameWidth="133" frameHeight="187"/>
+	<SubTexture name="walking0010" x="145" y="193" width="123" height="182" frameX="0" frameY="-1" frameWidth="133" frameHeight="187"/>
+	<SubTexture name="walking0011" x="145" y="193" width="123" height="182" frameX="0" frameY="-1" frameWidth="133" frameHeight="187"/>
+	<SubTexture name="walking0000" x="145" y="6" width="125" height="181" frameX="-2" frameY="-6" frameWidth="133" frameHeight="187"/>
+	<SubTexture name="walking0001" x="145" y="6" width="125" height="181" frameX="-2" frameY="-6" frameWidth="133" frameHeight="187"/>
+</TextureAtlas>

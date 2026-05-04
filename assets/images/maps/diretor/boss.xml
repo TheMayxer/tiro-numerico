@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="boss.png">
+	<!-- Created with Adobe Animate version 23.0.1.70 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="irritado0000" x="6" y="290" width="251" height="239"/>
+	<SubTexture name="irritado0001" x="6" y="290" width="251" height="239"/>
+	<SubTexture name="irritado0002" x="6" y="535" width="247" height="239" frameX="-3" frameY="0" frameWidth="251" frameHeight="239"/>
+	<SubTexture name="irritado0003" x="6" y="535" width="247" height="239" frameX="-3" frameY="0" frameWidth="251" frameHeight="239"/>
+	<SubTexture name="irritado0004" x="6" y="290" width="251" height="239"/>
+	<SubTexture name="irritado0005" x="6" y="290" width="251" height="239"/>
+	<SubTexture name="irritado0006" x="6" y="535" width="247" height="239" frameX="-3" frameY="0" frameWidth="251" frameHeight="239"/>
+	<SubTexture name="irritado0007" x="6" y="535" width="247" height="239" frameX="-3" frameY="0" frameWidth="251" frameHeight="239"/>
+	<SubTexture name="irritado0008" x="6" y="290" width="251" height="239"/>
+	<SubTexture name="irritado0009" x="6" y="290" width="251" height="239"/>
+	<SubTexture name="irritado0010" x="6" y="535" width="247" height="239" frameX="-3" frameY="0" frameWidth="251" frameHeight="239"/>
+	<SubTexture name="irritado0011" x="6" y="535" width="247" height="239" frameX="-3" frameY="0" frameWidth="251" frameHeight="239"/>
+	<SubTexture name="irritado0012" x="6" y="290" width="251" height="239"/>
+	<SubTexture name="irritado0013" x="6" y="290" width="251" height="239"/>
+	<SubTexture name="irritado0014" x="6" y="535" width="247" height="239" frameX="-3" frameY="0" frameWidth="251" frameHeight="239"/>
+	<SubTexture name="irritado0015" x="6" y="535" width="247" height="239" frameX="-3" frameY="0" frameWidth="251" frameHeight="239"/>
+	<SubTexture name="morrendo0000" x="6" y="6" width="320" height="278"/>
+	<SubTexture name="morrendo0001" x="332" y="289" width="319" height="277" frameX="0" frameY="0" frameWidth="320" frameHeight="278"/>
+	<SubTexture name="morrendo0002" x="332" y="6" width="320" height="277" frameX="0" frameY="0" frameWidth="320" frameHeight="278"/>
+	<SubTexture name="morrendo0003" x="332" y="289" width="319" height="277" frameX="0" frameY="0" frameWidth="320" frameHeight="278"/>
+	<SubTexture name="parado0000" x="657" y="521" width="213" height="262"/>
+	<SubTexture name="parado0001" x="657" y="521" width="213" height="262"/>
+	<SubTexture name="parado0002" x="259" y="572" width="213" height="261" frameX="0" frameY="0" frameWidth="213" frameHeight="262"/>
+	<SubTexture name="parado0003" x="259" y="572" width="213" height="261" frameX="0" frameY="0" frameWidth="213" frameHeight="262"/>
+	<SubTexture name="rindo0000" x="657" y="289" width="261" height="226" frameX="-1" frameY="0" frameWidth="262" frameHeight="226"/>
+	<SubTexture name="rindo0001" x="657" y="289" width="261" height="226" frameX="-1" frameY="0" frameWidth="262" frameHeight="226"/>
+	<SubTexture name="rindo0002" x="658" y="6" width="259" height="225" frameX="0" frameY="0" frameWidth="262" frameHeight="226"/>
+	<SubTexture name="rindo0003" x="658" y="6" width="259" height="225" frameX="0" frameY="0" frameWidth="262" frameHeight="226"/>
+	<SubTexture name="rindo0004" x="657" y="289" width="261" height="226" frameX="-1" frameY="0" frameWidth="262" frameHeight="226"/>
+	<SubTexture name="rindo0005" x="657" y="289" width="261" height="226" frameX="-1" frameY="0" frameWidth="262" frameHeight="226"/>
+	<SubTexture name="rindo0006" x="658" y="6" width="259" height="225" frameX="0" frameY="0" frameWidth="262" frameHeight="226"/>
+	<SubTexture name="rindo0007" x="658" y="6" width="259" height="225" frameX="0" frameY="0" frameWidth="262" frameHeight="226"/>
+	<SubTexture name="rindo0008" x="657" y="289" width="261" height="226" frameX="-1" frameY="0" frameWidth="262" frameHeight="226"/>
+	<SubTexture name="rindo0009" x="657" y="289" width="261" height="226" frameX="-1" frameY="0" frameWidth="262" frameHeight="226"/>
+	<SubTexture name="rindo0010" x="658" y="6" width="259" height="225" frameX="0" frameY="0" frameWidth="262" frameHeight="226"/>
+	<SubTexture name="rindo0011" x="658" y="6" width="259" height="225" frameX="0" frameY="0" frameWidth="262" frameHeight="226"/>
+	<SubTexture name="rindo0012" x="657" y="289" width="261" height="226" frameX="-1" frameY="0" frameWidth="262" frameHeight="226"/>
+	<SubTexture name="rindo0013" x="657" y="289" width="261" height="226" frameX="-1" frameY="0" frameWidth="262" frameHeight="226"/>
+	<SubTexture name="rindo0014" x="658" y="6" width="259" height="225" frameX="0" frameY="0" frameWidth="262" frameHeight="226"/>
+	<SubTexture name="rindo0015" x="658" y="6" width="259" height="225" frameX="0" frameY="0" frameWidth="262" frameHeight="226"/>
+</TextureAtlas>

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="ganhou.png">
+	<!-- Created with Adobe Animate version 23.0.1.70 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="ganhou0000" x="6" y="716" width="1174" height="704" frameX="0" frameY="0" frameWidth="1175" frameHeight="704"/>
+	<SubTexture name="ganhou0001" x="6" y="716" width="1174" height="704" frameX="0" frameY="0" frameWidth="1175" frameHeight="704"/>
+	<SubTexture name="ganhou0002" x="6" y="6" width="1175" height="704"/>
+	<SubTexture name="ganhou0003" x="6" y="6" width="1175" height="704"/>
+</TextureAtlas>

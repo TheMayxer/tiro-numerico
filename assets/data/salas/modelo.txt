@@ -1,0 +1,3 @@
+playerPos = [posição X, posição Y]
+enemyPositions -> [[posição X, posição Y]]
+collisions -> [[posição X, posição Y], [largura, altura]]
